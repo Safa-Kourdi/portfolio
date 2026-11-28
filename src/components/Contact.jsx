@@ -10,14 +10,14 @@ export default function Contact() {
           <a href="mailto:sofesy702@gmail.com" className="btn btn-primary">
             Email Me
           </a>
-          <a
+          {/* <a
             href="https://www.linkedin.com/in/safa-kourdi-2a2b43440"
             target="_blank"
             rel="noreferrer"
             className="btn btn-outline"
           >
             LinkedIn
-          </a>
+          </a> */}
           <a
             href="https://github.com/Safa-Kourdi"
             target="_blank"
