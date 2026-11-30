@@ -36,13 +36,13 @@ const projects = [
     tech: ["React", "JavaScript", "CSS"],
     link: "https://github.com/Safa-Kourdi/weather-app",
   },
-  {
-    title: "Prayers Timing",
-    description:
-      "Daily prayer times with a live countdown to the next prayer and a city selector, using the Aladhan API.",
-    tech: ["React", "Vite", "REST API"],
-    link: "https://github.com/Safa-Kourdi/prayers-timing",
-  },
+  // {
+  //   title: "Prayers Timing",
+  //   description:
+  //     "Daily prayer times with a live countdown to the next prayer and a city selector, using the Aladhan API.",
+  //   tech: ["React", "Vite", "REST API"],
+  //   link: "https://github.com/Safa-Kourdi/prayers-timing",
+  // },
   {
     title: "My Pretty Tasks",
     description:
